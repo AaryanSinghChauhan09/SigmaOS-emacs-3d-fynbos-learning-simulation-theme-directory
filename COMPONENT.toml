@@ -7,7 +7,7 @@ description = "Emacs 3D fynbos learning simulation theme directory — SigmaOS c
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-fynbos-learning-simulation-theme-directory"]
 depends_on = []
 
 [maturity]
