@@ -4,7 +4,7 @@ Emacs 3D fynbos learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-fynbos-learning-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
